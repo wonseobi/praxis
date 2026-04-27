@@ -1983,7 +1983,7 @@
             <li>Live transcripts and smart handoffs to your team</li>
             <li>HIPAA-compliant with a full audit trail on every call</li>
           </ul>
-          <a href="#" class="btn btn-ghost">Explore Voice Agent <span class="arr">→</span></a>
+          <a href="/voice-agent.php" class="btn btn-ghost">Explore Voice Agent <span class="arr">→</span></a>
         </div>
         <div class="dd-visual voice">
           <div class="v-panel">
@@ -2068,7 +2068,7 @@
             <li>Schema, internal links, and Core Web Vitals kept in shape</li>
             <li>Weekly digest of exactly what changed and why</li>
           </ul>
-          <a href="#" class="btn btn-ghost">Explore SEO Agent <span class="arr">→</span></a>
+          <a href="/seo-agent.php" class="btn btn-ghost">Explore SEO Agent <span class="arr">→</span></a>
         </div>
       </div>
 
@@ -2084,7 +2084,7 @@
             <li>Consent and disclaimers included and reviewed by counsel</li>
             <li>Hooks into your CRM and scheduler</li>
           </ul>
-          <a href="#" class="btn btn-ghost">Explore Smile Simulator <span class="arr">→</span></a>
+          <a href="/smile-simulator.php" class="btn btn-ghost">Explore Smile Simulator <span class="arr">→</span></a>
         </div>
         <div class="dd-visual smile">
           <div class="m-panel">
@@ -2289,10 +2289,10 @@
         </div>
         <div class="foot-col">
           <h5>Product</h5>
-          <a href="#">Voice Agent</a>
-          <a href="#">SEO Agent</a>
-          <a href="#">Smile Simulator</a>
-          <a href="#pricing">Pricing</a>
+          <a href="/voice-agent.php">Voice Agent</a>
+          <a href="/seo-agent.php">SEO Agent</a>
+          <a href="/smile-simulator.php">Smile Simulator</a>
+          <a href="/pricing.php">Pricing</a>
         </div>
         <div class="foot-col">
           <h5>Company</h5>

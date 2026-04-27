@@ -388,6 +388,7 @@ $page_desc  = $page_desc  ?? 'Praxis AI — 24/7 Voice Agent, SEO Agent and smil
       .wrap { padding: 0 18px; }
       .legal-body { padding: 56px 0 80px; }
     }
+    <?= $page_styles ?? '' ?>
   </style>
 </head>
 <body>

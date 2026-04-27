@@ -9,10 +9,10 @@
         </div>
         <div class="foot-col">
           <h5>Product</h5>
-          <a href="/#products">Voice Agent</a>
-          <a href="/#products">SEO Agent</a>
-          <a href="/#products">Smile Simulator</a>
-          <a href="/#pricing">Pricing</a>
+          <a href="/voice-agent.php">Voice Agent</a>
+          <a href="/seo-agent.php">SEO Agent</a>
+          <a href="/smile-simulator.php">Smile Simulator</a>
+          <a href="/pricing.php">Pricing</a>
         </div>
         <div class="foot-col">
           <h5>Company</h5>

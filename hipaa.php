@@ -25,10 +25,6 @@ include '_inc/nav.php';
           <p>Praxis AI is committed to maintaining full compliance with the Health Insurance Portability and Accountability Act of 1996 ("HIPAA") and the Health Information Technology for Economic and Clinical Health Act ("HITECH"). As a Business Associate under HIPAA, we recognise that dental practices entrust us with sensitive patient information, and we take that responsibility seriously.</p>
           <p>This page describes how Praxis AI handles Protected Health Information ("PHI"), the safeguards we have in place, and what your practice needs to know to maintain its own HIPAA compliance when using our Services.</p>
 
-          <div class="callout green">
-            <p><strong>We sign a BAA with every customer.</strong> A Business Associate Agreement is automatically executed when you subscribe to any Praxis AI plan. No additional action is required on your part. <a href="/baa.php">Review the BAA →</a></p>
-          </div>
-
           <h2 id="what-is-phi">What Is Protected Health Information?</h2>
           <p>Under HIPAA, PHI is any individually identifiable health information held or transmitted by a Covered Entity or its Business Associate, regardless of form (electronic, paper, or oral). PHI includes, but is not limited to:</p>
           <ul>

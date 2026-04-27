@@ -26,10 +26,6 @@ include '_inc/nav.php';
           <p>Praxis AI, Inc. ("Praxis AI," "we," "our," or "us") operates the website at <a href="https://itspraxis.ai">itspraxis.ai</a> and provides AI-powered growth tools for dental practices (the "Services"). This Privacy Policy explains what information we collect, how we use it, who we share it with, and the rights you have over your data.</p>
           <p>By using our Services, you agree to the practices described in this policy. If you do not agree, please discontinue use of our Services.</p>
 
-          <div class="callout green">
-            <p><strong>HIPAA note.</strong> When Praxis AI processes Protected Health Information (PHI) on behalf of a dental practice, it does so as a Business Associate under HIPAA. That relationship is governed by our <a href="/baa.php">Business Associate Agreement</a>, not this Privacy Policy.</p>
-          </div>
-
           <h2 id="information-we-collect">Information We Collect</h2>
           <h3>Information you provide directly</h3>
           <ul>
