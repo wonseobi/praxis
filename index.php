@@ -2310,10 +2310,10 @@
         </div>
         <div class="foot-col">
           <h5>Legal</h5>
-          <a href="#">Privacy</a>
-          <a href="#">Terms</a>
-          <a href="#">BAA</a>
-          <a href="#">HIPAA</a>
+          <a href="/privacy.php">Privacy</a>
+          <a href="/terms.php">Terms</a>
+          <a href="/baa.php">BAA</a>
+          <a href="/hipaa.php">HIPAA</a>
         </div>
       </div>
       <div class="foot-bottom">
