@@ -9,10 +9,10 @@
         </div>
         <div class="foot-col">
           <h5>Product</h5>
-          <a href="/voice-agent.php">Voice Agent</a>
-          <a href="/seo-agent.php">SEO Agent</a>
-          <a href="/smile-simulator.php">Smile Simulator</a>
-          <a href="/pricing.php">Pricing</a>
+          <a href="/voice-agent">Voice Agent</a>
+          <a href="/seo-agent">SEO Agent</a>
+          <a href="/smile-simulator">Smile Simulator</a>
+          <a href="/pricing">Pricing</a>
         </div>
         <div class="foot-col">
           <h5>Company</h5>
@@ -30,10 +30,10 @@
         </div>
         <div class="foot-col">
           <h5>Legal</h5>
-          <a href="/privacy.php">Privacy</a>
-          <a href="/terms.php">Terms</a>
-          <a href="/baa.php">BAA</a>
-          <a href="/hipaa.php">HIPAA</a>
+          <a href="/privacy">Privacy</a>
+          <a href="/terms">Terms</a>
+          <a href="/baa">BAA</a>
+          <a href="/hipaa">HIPAA</a>
         </div>
       </div>
       <div class="foot-bottom">

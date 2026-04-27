@@ -275,7 +275,7 @@ include '_inc/nav.php';
       <h2 class="display">Show them the<br/>smile. Close the case.</h2>
       <div class="cta-btns">
         <a href="https://api.leadconnectorhq.com/widget/booking/saM28Rl1A9KH4KkDgY8d" target="_blank" class="btn btn-ink">Book a demo <span class="arr">→</span></a>
-        <a href="/pricing.php" class="btn btn-ghost">View pricing</a>
+        <a href="/pricing" class="btn btn-ghost">View pricing</a>
       </div>
     </div>
   </section>

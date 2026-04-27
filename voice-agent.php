@@ -460,7 +460,7 @@ include '_inc/nav.php';
         <div class="badge">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
         </div>
-        <p>All call data is encrypted at rest (AES-256) and in transit (TLS 1.2+). We sign a BAA with every customer by default. <a href="/hipaa.php">Read our HIPAA compliance overview →</a></p>
+        <p>All call data is encrypted at rest (AES-256) and in transit (TLS 1.2+). We sign a BAA with every customer by default. <a href="/hipaa">Read our HIPAA compliance overview →</a></p>
       </div>
     </div>
   </section>
@@ -472,7 +472,7 @@ include '_inc/nav.php';
       <h2 class="display">Stop losing calls.<br/>Start keeping patients.</h2>
       <div class="cta-btns">
         <a href="https://api.leadconnectorhq.com/widget/booking/saM28Rl1A9KH4KkDgY8d" target="_blank" class="btn btn-ink">Book a demo <span class="arr">→</span></a>
-        <a href="/pricing.php" class="btn btn-ghost">View pricing</a>
+        <a href="/pricing" class="btn btn-ghost">View pricing</a>
       </div>
     </div>
   </section>

@@ -1983,7 +1983,7 @@
             <li>Live transcripts and smart handoffs to your team</li>
             <li>HIPAA-compliant with a full audit trail on every call</li>
           </ul>
-          <a href="/voice-agent.php" class="btn btn-ghost">Explore Voice Agent <span class="arr">→</span></a>
+          <a href="/voice-agent" class="btn btn-ghost">Explore Voice Agent <span class="arr">→</span></a>
         </div>
         <div class="dd-visual voice">
           <div class="v-panel">
@@ -2068,7 +2068,7 @@
             <li>Schema, internal links, and Core Web Vitals kept in shape</li>
             <li>Weekly digest of exactly what changed and why</li>
           </ul>
-          <a href="/seo-agent.php" class="btn btn-ghost">Explore SEO Agent <span class="arr">→</span></a>
+          <a href="/seo-agent" class="btn btn-ghost">Explore SEO Agent <span class="arr">→</span></a>
         </div>
       </div>
 
@@ -2084,7 +2084,7 @@
             <li>Consent and disclaimers included and reviewed by counsel</li>
             <li>Hooks into your CRM and scheduler</li>
           </ul>
-          <a href="/smile-simulator.php" class="btn btn-ghost">Explore Smile Simulator <span class="arr">→</span></a>
+          <a href="/smile-simulator" class="btn btn-ghost">Explore Smile Simulator <span class="arr">→</span></a>
         </div>
         <div class="dd-visual smile">
           <div class="m-panel">
@@ -2289,10 +2289,10 @@
         </div>
         <div class="foot-col">
           <h5>Product</h5>
-          <a href="/voice-agent.php">Voice Agent</a>
-          <a href="/seo-agent.php">SEO Agent</a>
-          <a href="/smile-simulator.php">Smile Simulator</a>
-          <a href="/pricing.php">Pricing</a>
+          <a href="/voice-agent">Voice Agent</a>
+          <a href="/seo-agent">SEO Agent</a>
+          <a href="/smile-simulator">Smile Simulator</a>
+          <a href="/pricing">Pricing</a>
         </div>
         <div class="foot-col">
           <h5>Company</h5>
@@ -2310,10 +2310,10 @@
         </div>
         <div class="foot-col">
           <h5>Legal</h5>
-          <a href="/privacy.php">Privacy</a>
-          <a href="/terms.php">Terms</a>
-          <a href="/baa.php">BAA</a>
-          <a href="/hipaa.php">HIPAA</a>
+          <a href="/privacy">Privacy</a>
+          <a href="/terms">Terms</a>
+          <a href="/baa">BAA</a>
+          <a href="/hipaa">HIPAA</a>
         </div>
       </div>
       <div class="foot-bottom">

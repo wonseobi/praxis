@@ -364,7 +364,7 @@ include '_inc/nav.php';
         </details>
         <details>
           <summary>What about HIPAA?</summary>
-          <p>Every agent runs on HIPAA-compliant infrastructure and we sign a BAA by default. Call recordings, transcripts, and patient data are encrypted at rest and in transit. <a href="/hipaa.php">Read our full HIPAA compliance overview →</a></p>
+          <p>Every agent runs on HIPAA-compliant infrastructure and we sign a BAA by default. Call recordings, transcripts, and patient data are encrypted at rest and in transit. <a href="/hipaa">Read our full HIPAA compliance overview →</a></p>
         </details>
         <details>
           <summary>Can I buy just one agent?</summary>
