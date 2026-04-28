@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>24/7 Voice Agent, SEO Agent and smile simulator for dental practices</title>
   <meta name="description" content="Boost your dental practice with Praxis AI’s 24/7 voice agent and SEO automation. Capture more leads, book more patients, and scale your growth effortlessly.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" />
@@ -2296,17 +2297,17 @@
         </div>
         <div class="foot-col">
           <h5>Company</h5>
-          <a href="#">About</a>
-          <a href="#">Careers</a>
-          <a href="#">Customers</a>
-          <a href="#">Press</a>
+          <a href="/about">About</a>
+          <a href="/careers">Careers</a>
+          <a href="/customers">Customers</a>
+          <a href="/press">Press</a>
         </div>
         <div class="foot-col">
           <h5>Resources</h5>
-          <a href="#">Blog</a>
-          <a href="#">Case studies</a>
-          <a href="#">Security</a>
-          <a href="#">Changelog</a>
+          <a href="/blog">Blog</a>
+          <a href="/case-studies">Case studies</a>
+          <a href="/security">Security</a>
+          <a href="/changelog">Changelog</a>
         </div>
         <div class="foot-col">
           <h5>Legal</h5>

@@ -16,17 +16,17 @@
         </div>
         <div class="foot-col">
           <h5>Company</h5>
-          <a href="#">About</a>
-          <a href="#">Careers</a>
-          <a href="#">Customers</a>
-          <a href="#">Press</a>
+          <a href="/about">About</a>
+          <a href="/careers">Careers</a>
+          <a href="/customers">Customers</a>
+          <a href="/press">Press</a>
         </div>
         <div class="foot-col">
           <h5>Resources</h5>
-          <a href="#">Blog</a>
-          <a href="#">Case studies</a>
-          <a href="#">Security</a>
-          <a href="#">Changelog</a>
+          <a href="/blog">Blog</a>
+          <a href="/case-studies">Case studies</a>
+          <a href="/security">Security</a>
+          <a href="/changelog">Changelog</a>
         </div>
         <div class="foot-col">
           <h5>Legal</h5>

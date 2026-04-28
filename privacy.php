@@ -106,9 +106,6 @@ include '_inc/nav.php';
           </ul>
           <p>To exercise any of these rights, email us at <a href="mailto:privacy@itspraxis.ai">privacy@itspraxis.ai</a>. We will respond within 30 days.</p>
 
-          <h2 id="children">Children's Privacy</h2>
-          <p>Our Services are directed to dental practices and business professionals. We do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information, please contact us and we will delete it promptly.</p>
-
           <h2 id="changes">Changes to This Policy</h2>
           <p>We may update this Privacy Policy from time to time. We will notify you of material changes by email or by posting a prominent notice on our website at least 14 days before the change takes effect. Continued use of the Services after the effective date constitutes acceptance of the updated policy.</p>
 
@@ -133,7 +130,6 @@ include '_inc/nav.php';
             <li><a href="#retention">Data Retention</a></li>
             <li><a href="#security">Security</a></li>
             <li><a href="#your-rights">Your Rights</a></li>
-            <li><a href="#children">Children's Privacy</a></li>
             <li><a href="#changes">Changes</a></li>
             <li><a href="#contact">Contact Us</a></li>
           </ul>
